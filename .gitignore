@@ -1,4 +1,6 @@
 /Data
 #*.cvs
 
+__pycache__
+
 ModelRegression.py
