@@ -8,6 +8,7 @@ from Classification.Knn import mKnnClasification
 from Classification.LogisticRegression import mLogisticRegression
 
 from Classification.Tree import mTree
+
 import ModelRegression as mr
 import NonRegression  as nr
 
@@ -27,14 +28,17 @@ def Main():
     
         # mKnnClasification(dfKnn) # OK     
         # mTree(dfTree) # PNG LIBRARIES LACK 
-        
-        # mr.mLinearRegression(df)
-        # mr.mPolynomialRegression(df)
+
+        # mr.mLinearRegression(df)    
+        # mr.mlPolynomialRegression(df)
         
         # nr.NonRegression(dfNon) # ONE Error 
         # mLogisticRegression(dfBool) # Listo 
+ 
+        # Clustoring --------------------------------------------------------------------
 
-    
+        
+
     except IndexError as e:
         print("Error Index --> ", e)
         traceback.print_exec()
