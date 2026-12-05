@@ -9,6 +9,9 @@ from Classification.LogisticRegression import mLogisticRegression
 
 from Classification.Tree import mTree
 
+from Clustering.Hierachical import mHierichical
+from Clustering.KMeans import mKmeans
+from Clustering.dbscan import mDbscan
 import ModelRegression as mr
 import NonRegression  as nr
 
@@ -25,19 +28,32 @@ def Main():
         
         df.head()
         df.describe() 
-    
+
+        # ----------------------------------  Classification 
+
         # mKnnClasification(dfKnn) # OK     
-        # mTree(dfTree) # PNG LIBRARIES LACK 
+        # mTree(dfTree) # PNG LIBRARIES LACK --- txt FIle  LIbririe with Conda  
+        # mLogisticRegression(dfBool) # Listo 
+
+        # smv ------ > 
+
+        # ----------------------------------- Regression / Non (example)
 
         # mr.mLinearRegression(df)    
         # mr.mlPolynomialRegression(df)
         
         # nr.NonRegression(dfNon) # ONE Error 
-        # mLogisticRegression(dfBool) # Listo 
  
         # Clustoring --------------------------------------------------------------------
-
         
+        # Kmenas 
+        #        mKmeans() # ---- >  Data 2nd plot  ---> mc. 
+        
+        # Hierichical 
+        mHierichical() # 2nd data ----> Volver a revisar   
+
+        # dbscan
+        mDbscan() # Revisar Continuamente  ---> Apartado  (Examen)  
 
     except IndexError as e:
         print("Error Index --> ", e)

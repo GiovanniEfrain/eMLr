@@ -4,7 +4,7 @@ import traceback
 
 from sklearn import metrics, preprocessing
 from sklearn.model_selection import train_test_split
-from sklearn.tree import DecisionTreeClassifier
+from sklearn.tree import DecisionTreeClassifier, export_graphviz
 
 
 def mTree(df): 
@@ -48,8 +48,9 @@ def mTree(df):
 
         print(" DecisionTree's Accuracy: ", metrics.accuracy_score(y_testset, predTree) )
 
-        
-         
+        export_graphviz(drugTree, out_file='tree.dot', filled=True, feature_names=['Age', 'Sex', 'BP', 'Cholesterol', 'Na_to_K'])
+        # !dot -Tpng tree.dot -o tree.png
+
     except KeyError as e:
         print(" ERROR TREE ", e)
         traceback.print_exec()
